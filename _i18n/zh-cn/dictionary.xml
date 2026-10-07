@@ -1025,4 +1025,86 @@
   <block id="5eb5d5752efd31fd46b0201cfca01e77" category="paragraph">不支持将系统从 PAYGO 转换为 BYOL 许可（反之亦然）。如果要在 PAYGO 订阅和 BYOL 订阅之间切换，则需要部署新系统并将数据从现有系统复制到新系统。</block>
   <block id="8c7bfac6e491e33091d317e6d08f0751" category="sidebar">Cloud Volumes ONTAP 的 BYOL 许可证</block>
   <block id="c04205f36d58d2d1ec62c2899d062abf" category="paragraph">对于新的专用模式部署，请改用基于容量的授权。请参阅<block ref="e18a894e162de115535720d8609168d7" category="inline-link-rx"></block>。</block>
+  <block id="c94428bb3046fd91680400484ec8c2c2" category="summary">关于 NetApp Console 中 Licenses and subscriptions 的常见问题解答。</block>
+  <block id="e39296410a50d9564db54d62c735ace8" category="doc">Licenses and subscriptions 的常见问题</block>
+  <block id="fca1552e54aafb03817332403cc25be2" category="paragraph">此页面提供有关 NetApp Console 中许可证和订阅的常见问题解答。它侧重于在管理直接许可证、Marketplace 订阅、私人优惠、Keystone 订阅和计费首选项时有用的概念、决策和限制。</block>
+  <block id="95b63cfa66fbe939afaa56fb263790be" category="section-title">概述和访问</block>
+  <block id="91ba5c879d87d8a3393b194c6d180bcf" category="list-title">NetApp Console 中的直接许可、市场订阅和 Keystone 订阅之间有什么区别？</block>
+  <block id="15757781995964d7beff8f186804e435" category="list-text">*直接许可证*是从 NetApp 购买的，通常使用许可证文件、序列号或容量授权进行管理。它通常被称为自带许可证（BYOL）。</block>
+  <block id="98eda3e5bd29aa5ea47544d5bd2448f8" category="list-text">*Marketplace 订阅*是通过 AWS Marketplace、Azure Marketplace 或 Google Cloud Marketplace 购买或激活的。费用通过云提供商收取。</block>
+  <block id="7c9b1ba75dc2c146109c9ad8370d8a9f" category="list-text">*Keystone 订阅*是一项 NetApp 消费协议。在 NetApp 授权您的 Console 帐户后，符合条件的 Cloud Volumes ONTAP 部署可以使用 Keystone 作为其计费方法。</block>
+  <block id="97bc8230771ed4fb4237964d5f13f463" category="paragraph-title">为什么我的 licenses and subscriptions 不会自动在 NetApp Console 中显示？</block>
+  <block id="5800153968c3897b3c766be08c28d5c6" category="paragraph">只有当您的 Console 帐户也与 NetApp 支持站点（NSS）帐户相关联时，才会自动显示许可证和订阅信息。如果您的 Console 帐户未与 NSS 帐户关联，则需要手动添加许可证。使用情况、容量和其他详细信息也不会自动更新<block ref="d91c407ebd602e3da49f4a9118ef9c8a" category="inline-link-rx"></block>。</block>
+  <block id="7ff3ccb91596a802d1df63e95ddd3bd3" category="paragraph-title">是否需要 Console 代理才能查看我的 licenses and subscriptions？</block>
+  <block id="7e6983239f1be0a45976fcb886e9f284" category="paragraph">您需要部署控制台代理才能查看订阅信息。还需要代理才能查看 Cloud Volumes ONTAP 的直接许可证。</block>
+  <block id="6ee01e6be90e0aa1a6f4060e3db3a9da" category="paragraph-title">我可以在 NetApp Console 中管理哪些服务的 Licenses and subscriptions？</block>
+  <block id="1a6db682e7620d09c7c25e949ab7f6e3" category="paragraph">您可以管理备份和恢复、云分层、Cloud Volumes ONTAP、灾难恢复（仅限 BYOL）和勒索软件弹性的许可证和订阅。</block>
+  <block id="b3f3c02902f1b0853ad298e9918b56e8" category="paragraph-title">哪些角色可以在 NetApp Console 中管理许可证和订阅？</block>
+  <block id="fa2d64346232775184ba10a2678ec588" category="paragraph">具有 Licenses and subscriptions 管理员角色的用户可以添加、编辑和删除直接许可证，以及关联或取消关联 Marketplace 和 Keystone 订阅。</block>
+  <block id="58b6288a421556df6043d39b64070b4c" category="paragraph">具有相应查看者权限的用户可以查看 Licenses and subscriptions，但不能进行更改。</block>
+  <block id="052c4c5af2acbc73e0fbe897f70f8ebc" category="paragraph-title">为什么无法从概览控制面板添加新许可证或订阅？</block>
+  <block id="2bd901bcae2ca84d22543fa99bd68ecc" category="paragraph">概览控制面板用于查看和解决现有许可问题。要添加直接许可证，请转到*直接许可证*。要添加或关联 Marketplace 订阅，请转到*Marketplace 订阅*。</block>
+  <block id="72f39c1f99603202cb121b40b8c90b60" category="paragraph-title">如何知道许可证或订阅是否需要注意？</block>
+  <block id="7a5e45661d4123156602f6a2dabd24f5" category="paragraph">概览仪表板的 *需要操作* 磁贴会提醒您即将到期或达到容量限制的 Licenses and subscriptions。如果未显示 *解决*，则表示不存在需要采取行动的问题。选择 *解决* 会将您带到一个页面，您可以在其中查看和解决 *许可证* 或 *订阅* 选项卡中的问题。</block>
+  <block id="4f25441eda7b667305d4891e08c98400" category="section-title">直接许可（BYOL）</block>
+  <block id="96a9a822e874fd81749e2f1a2b6e306c" category="paragraph-title">关联 NSS 帐户和手动上传许可证文件有什么区别？</block>
+  <block id="c4e4d091ff4be8fba7d96f91fc54765c" category="paragraph">将您的 Console 帐户与 NSS 帐户关联，可让 Console 自动检测并更新您的许可证。当您输入序列号以添加或更新许可证时，也需要执行此操作。</block>
+  <block id="d851862c0f2c2d5206d7a430fd4f1e3c" category="paragraph">当 Console 没有互联网访问权限，或者您的 Console 帐户未与 NSS 帐户关联时，您需要手动获取并上传 NetApp 许可证文件。在这些情况下，Console 无法自动查询或更新您的许可证。</block>
+  <block id="72be90f765aa59906f1d62ea6f3698f7" category="list-title">Cloud Volumes ONTAP 基于容量和基于节点的 BYOL 许可之间有什么区别？</block>
+  <block id="c86c234ca98705da5ac2cf9fd42dbfb8" category="list-text">对于 *基于容量的 BYOL 许可证*，许可证与您的控制台帐户相关联，而不是单个系统；每个系统都有自己的序列号，但同一帐户下的多个系统从共享容量池中提取容量。</block>
+  <block id="03362570512ef9746d63f37f7a8b7080" category="list-text">对于*基于节点的 BYOL 许可证*，池化不适用：每个 Cloud Volumes ONTAP 系统都需要自己的专用系统许可证，但如果您删除原始系统，则可以将许可证转移到新系统。</block>
+  <block id="bbad4106c25308fe9d3f73fb73d83cf6" category="inline-link">了解如何将基于节点的许可证转换为基于容量的许可证</block>
+  <block id="d063728e3e5084e5fc69b2ddcdf6e039" category="paragraph">基于节点的许可是上一代模型。NetApp 建议对所有新部署使用基于容量的许可，并且必须转换现有的基于节点的许可证<block ref="78ff16872c9f49d77b6b262196f53fa3" category="inline-link-rx"></block>。</block>
+  <block id="f25ba906034fd51dd96d732d92ada1c7" category="paragraph-title">当我将未分配的 Cloud Volumes ONTAP 许可证交换为其他服务时会发生什么？</block>
+  <block id="6ee37870f03dbded2322b3f33f465c2f" category="paragraph">交换未分配的 Cloud Volumes ONTAP 许可证将吊销该许可证，并为新服务（NetApp Backup and Recovery、数据分类或云分层）创建等价于美元的许可证。</block>
+  <block id="21fe571bcca5441bc73f4f47f9b69690" category="list-text">HA 对的许可将转换为 51 TiB 直接许可。</block>
+  <block id="9da8005427de9857faf9e978012fc803" category="list-text">单个节点的许可将转换为 32 TiB 的直接许可。</block>
+  <block id="6f804e7300ccd6aa4b32373ab4627167" category="paragraph">已转换的许可证与原始 Cloud Volumes ONTAP 许可证保持相同的到期日期。</block>
+  <block id="e43abd0e284b050c49d5467674a8e6d4" category="paragraph-title">如何知道我是按 BYOL 许可证还是 PAYGO Marketplace 订阅付费？</block>
+  <block id="584fef7cc7b53eef9d7493a2eb0a4539" category="paragraph">控制台将首先尝试对可用的 NetApp 许可证收取使用费。如果没有足够的许可证容量，则会根据链接的 Marketplace PAYGO 订阅收取使用费。</block>
+  <block id="ab151b5bc21dd015daf8120f1e3b41b3" category="paragraph">更改基于容量的许可套餐不会改变使用量是通过 NetApp 购买的许可证（BYOL）还是 Marketplace PAYGO 订阅进行计费。您无需将 BYOL 许可证转换为 Marketplace 订阅，反之亦然。</block>
+  <block id="42a94f2594c760c6f154eeb8e4d5e03b" category="paragraph-title">如果我选择了 Marketplace 合同中不包含的收费方式，会发生什么情况？</block>
+  <block id="87b2cf4bb355ba521c552e592ad112be" category="paragraph">如果您选择了 Marketplace 私密优惠或合约中未包含的收费方式，则无法使用该 Marketplace 套餐。使用费将根据 NetApp 许可证收取（如有），或通过 PAYGO 收取。</block>
+  <block id="a5c2b81fbe88d1bf65404f4762cefc03" category="section-title">Marketplace 订阅和私有优惠</block>
+  <block id="e1336e4dc4959a89830db63c600b6e25" category="paragraph-title">我可以将多少个 Marketplace 订阅与单个 Azure 订阅或 Google Cloud 项目关联？</block>
+  <block id="d992ff58ac6eb19a409f65a445fe12ba" category="paragraph">Azure 订阅或 Google Cloud 项目只能与一个 Marketplace 订阅相关联。如果要在同一 Azure 订阅或 Google Cloud 项目下对工作负载使用两个不同的 Marketplace 订阅，则必须创建两个单独的 Console 帐户，每个订阅一个帐户。</block>
+  <block id="f3442c3a8e665adfdf01f89a5cc83548" category="paragraph-title">我什么时候可以从 Licenses and subscriptions 中删除 Marketplace 订阅？</block>
+  <block id="87098940f387ae7be985359aba04b860" category="inline-link-macro">了解如何删除订阅</block>
+  <block id="01fd8eb45d4278f8a98fe31e5663adf7" category="paragraph">您只能删除状态为*已取消订阅*的订阅，在删除之前必须清除或重置所有相关设置、数据和配置。如果订阅仍在配置中，则*删除*选项不可用。<block ref="66fbc603396c2dce18c0e649567a9cf9" category="inline-link-macro-rx"></block>。</block>
+  <block id="ee5e6baebd6caafa4477793c1d126855" category="paragraph-title">多次接受或激活私人优惠有何风险？</block>
+  <block id="b515b2da3f5fbf13b5e757490029bf58" category="paragraph">多次接受和激活私人优惠可能会导致重复收费。跳过接受流程中的必要步骤也可能会导致计费错误或激活问题。</block>
+  <block id="ddb78f0e48ecb384173872083052805b" category="paragraph-title">如果私人优惠条款、定价或详细信息不正确，我该怎么做？</block>
+  <block id="ae7f532bfe6fb607d23c4deac70ce1b9" category="paragraph">如果您发现优惠条款、定价或详细信息存在差异，或者您不确定要接受哪项优惠，请不要接受该优惠。在继续操作之前，请联系您的 NetApp 销售或客户团队进行澄清。</block>
+  <block id="6c609d5952e2b5dee78195a5c3d73be2" category="paragraph-title">如果我接受修改后的 Google Cloud 私人优惠或已有有效的 PAYGO 订阅，会发生什么情况？</block>
+  <block id="4ca7b930f127f45934d6a3d9110011ad" category="paragraph">如果您已经有一个有效的 PAYGO 订阅或修改后的私人优惠，您只需要执行接受步骤。在这些情况下，Google Cloud Marketplace 会在同一列表中更新计划并保留相同的订阅 ID，因此控制台中的订阅关联将保持不变。</block>
+  <block id="8f800330489e046e59ba462eb4743db0" category="paragraph-title">我可以使用免费试用账单帐户接受 Google Cloud 私有优惠吗？</block>
+  <block id="08266351633fe7e64dcda058b80f4c4a" category="paragraph">不可以。您的 Google Cloud 计费帐户不能处于免费试用状态，因为免费试用帐户无法接受私有优惠。尝试使用试用计费帐户会导致错误，需要 NetApp 云团队的协助。</block>
+  <block id="4758cae9153e1d37d120173e1c17b899" category="paragraph-title">如果我使用多种 AWS 订阅类型或在产品列表之间迁移，我会被双重收费吗？</block>
+  <block id="6e0ffc28497d27ad3c6bea6ff91952d8" category="section-title">Keystone 订阅</block>
+  <block id="afeacbb0058824cb96ab345802f0253c" category="paragraph-title">为什么 NetApp 必须先授权我的控制台帐户，然后我才能使用 Keystone 订阅？</block>
+  <block id="cc3683b84103b9d7025843298b37841e" category="inline-link-macro">详细了解如何授权您的帐户进行 Keystone 订阅</block>
+  <block id="1ddbd326109478c150bd5ee42a2be073" category="paragraph">NetApp 必须先针对您的 Keystone 订阅对您的控制台帐户进行授权，然后您才能使用或管理这些订阅。此授权使符合条件的 Keystone 订阅在 NetApp Console 中可用。如果出现 *欢迎使用 NetApp Keystone* 页面，请按照该页面上的联系说明申请授权。<block ref="ccba95fb3ce5ea62a11f1072c0db5deb" category="inline-link-macro-rx"></block>。</block>
+  <block id="92603228098fd0a7bccc76d25d61ffa5" category="paragraph-title">链接 Keystone 订阅有什么作用？</block>
+  <block id="f8b7497895781a40e677a93347ac5ad8" category="paragraph">链接 Keystone 订阅会将其与您的控制台组织或帐户相关联，并在创建新的 Cloud Volumes ONTAP 工作环境时将其用作收费方法。</block>
+  <block id="baeca400c03940f797885029f24bbfb4" category="paragraph-title">何时可以取消 Keystone 订阅的链接？</block>
+  <block id="696a535afea51e6026dd909607ef3c19" category="paragraph">只有当 Keystone 订阅未附加到现有的 Cloud Volumes ONTAP 订阅时，您才能取消链接。</block>
+  <block id="393c65738fc34db3d8764271f51fc884" category="paragraph-title">如何请求更改 Keystone 订阅的承诺容量？</block>
+  <block id="de5f733948f9b5c6c1c221e061760e74" category="paragraph">您可以通过输入一个或多个订阅的请求承诺容量并提交其他详细信息，直接从 Console 向 NetApp 发送请求。这将在 NetApp 的系统中创建一个工单以供处理。</block>
+  <block id="1dc35a17e636bd2e2598155007f82709" category="paragraph-title">“NetApp 许可证优先”和“仅限市场订阅”计费模式有什么区别？</block>
+  <block id="1c3c2018e4d1bcc85efd8f3c7e03b1e0" category="paragraph">“NetApp 许可证优先”将通过您的有效 NetApp 许可证优先计费，一旦容量耗尽，使用情况将转至关联的市场订阅。“仅限市场订阅”通过市场合同指导所有计费，完全绕过 NetApp 许可证；这对于通过云提供商计费标准化采购的组织来说很常见。</block>
+  <block id="f38b3fa18b7aefec432eaa16e00fd1bb" category="paragraph-title">何时应在账单偏好设置中启用自定义 CVO 配置？</block>
+  <block id="5d383c647692922fe9435887ff48c455" category="paragraph">如果组织需要，请启用自定义 CVO 配置：</block>
+  <block id="d4af80d7cf6a6a78ae22554d3e6a4c44" category="list-text">将多个 Marketplace 订阅映射到同一云提供商下的单个 Cloud Volumes ONTAP 实例，因为不同的业务部门或环境维护不同的计费帐户。</block>
+  <block id="08cb18c400d0561bb5ba24bd41482941" category="list-text">将一个订阅映射到多个云项目。</block>
+  <block id="367951dd3427a3bc7d967d62fa29f958" category="paragraph">例如，如果业务部门 A 向一个 Azure 订阅计费，而业务部门 B 向另一个 Azure 订阅计费，则自定义 CVO 配置允许您将每个业务部门的 Cloud Volumes ONTAP 实例映射到其自己的订阅。</block>
+  <block id="9966fffbf27f7fdb0888dae3b958aee2" category="paragraph-title">如果在启用自定义 CVO 配置后将其禁用，会发生什么情况？</block>
+  <block id="aaf522015c944666cd50a385230fb07b" category="paragraph">禁用自定义 CVO 配置会将所有 Cloud Volumes ONTAP 计费重置为用于其他数据服务的全局计费模式（NetApp 许可证优先或仅限市场订阅），而不是自定义 CVO 配置所允许的按实例订阅映射。</block>
+  <block id="ef757573c417a6b6f47fed571a2762b0" category="paragraph-title">如果我同时拥有独立的 AWS 订阅和 NetApp Intelligent Services （NIS） 订阅，如何对 Cloud Volumes ONTAP 容量进行计费？</block>
+  <block id="9a99ccee6f9f390c3c6049ee3028f717" category="inline-link">详细了解 Cloud Volumes ONTAP 许可包</block>
+  <block id="f893601189dde189c09f2c31f2bc6a77" category="paragraph">如果您的 AWS 帐户可以同时使用这两个订阅，您可以使用计费首选项选择哪个订阅用于 Cloud Volumes ONTAP 容量计费。对于已通过 NIS 计费的现有 Cloud Volumes ONTAP 系统，除非您更新计费首选项，否则添加独立订阅不会更改计费。对于在独立订阅可用后创建的新部署，除非您覆盖它，否则默认情况下将使用独立订阅进行容量计费（Essentials/Freemium）<block ref="1ce900b2619df7c875d2732ee805a97d" category="inline-link-rx"></block>。</block>
+  <block id="9e45cbb032e60a5ad075f52ddebcb9d3" category="paragraph-title">我是否可以使用独立的 Cloud Volumes ONTAP AWS 订阅来为专业套餐或备份和恢复付费？</block>
+  <block id="2a5535a986bf2e8ab19fcdd0751b05b3" category="paragraph">不可以。独立的 Cloud Volumes ONTAP 订阅仅支持基于容量的 Essentials 和免费增值套餐；Professional 套餐不受支持，并继续通过 NIS 订阅收费。如果仅关联了独立订阅，则可以使用 Essentials 部署 Cloud Volumes ONTAP，但配置备份和恢复需要不同的订阅。<block ref="1ce900b2619df7c875d2732ee805a97d" category="inline-link-rx"></block>。</block>
+  <block id="d11ce840a3409047f1a6a0f11bf10453" category="paragraph-title">在账单偏好设置中，Keystone 字段用于什么？</block>
+  <block id="96805c41b51ac0c39a675d261c6a02ac" category="paragraph">Keystone 字段将计量服务使用情况连接到您的 Keystone 计费配置文件。*协议 ID* 是一个唯一的标识符，它将 NetApp Console 中的账单记录与您的 Keystone 协议关联起来，并允许同步使用情况报告。*服务范围*列出了 Keystone 协议涵盖的服务或容量池，明确了包括哪些工作负载或部署，并确保只有符合条件的资源才通过 Keystone 计费。</block>
+  <block id="1fe917b01f9a3f87fa2d7d3b7643fac1" category="sidebar">常见问题解答</block>
 </blocks>
