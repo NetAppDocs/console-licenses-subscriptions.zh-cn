@@ -42,7 +42,7 @@ summary: 在NetApp Console中配置计费首选项，以控制许可证、市场
 . 在 *Marketplace subscriptions* 下，为每个云提供商（AWS、Azure 和 Google Cloud）选择订阅。
 . 如果在单个云提供商下使用多个订阅，请启用 *自定义 CVO 配置*。
 . 或者，更新 *Invoice contacts* 和 *Notification contacts*。
-. 或者，输入 *Cost center tag* 以将账单与内部会计代码关联。
+. （可选）输入*成本中心标签*以将账单与内部会计代码相关联。
 . 选择“保存更改”。
 . 出现提示时，请查看确认对话框，然后选择 *确认*。
 

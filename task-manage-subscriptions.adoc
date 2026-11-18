@@ -33,15 +33,22 @@ NOTE: *市场订阅*页面列出了所有许可证。有关特定数据服务的
 您可以直接从控制台订阅市场订阅。
 
 
-NOTE: 对于 AWS，您的帐户可能有多个可用的 NetApp 市场订阅。如果仅关联独立的 Cloud Volumes ONTAP 订阅，则可以使用 Essentials 部署 Cloud Volumes ONTAP，但配置 Backup and Recovery 需要不同的订阅。要选择哪个订阅用于 Cloud Volumes ONTAP 容量计费（包括更改现有系统的计费），请转到 *Administration > Licenses and subscriptions > Billing preferences*。
+NOTE: 对于 AWS，您的帐户可能有多个可用的 NetApp 市场订阅，涵盖四种产品类型：仅 Cloud Volumes ONTAP（年度合同）、仅 Cloud Volumes ONTAP（PAYGO）、NetApp Intelligent Services（年度合同）和 NetApp Intelligent Services（PAYGO）。如果您关联仅 Cloud Volumes ONTAP 订阅，则可以使用 Essentials 部署 Cloud Volumes ONTAP，但配置 Backup and Recovery 需要不同的订阅。要选择用于 Cloud Volumes ONTAP 容量计费的订阅（包括更改现有系统的计费），请转到 *管理 > Licenses and subscriptions > 计费首选项*。
 
 .步骤
 . 从NetApp Console菜单中，选择“管理 >Licenses and subscriptions”。
-. 选择*市场订阅*。
-. 在*订阅*表上方，选择*添加订阅*。
-. 在添加订阅对话框中，选择一个云提供商。
+. 选择 *Marketplace 订阅*。
+. 在*订阅*表格上方，选择*添加订阅*。
+. 在*添加订阅*对话框中，选择一个云提供商。
 +
-.. 如果选择 AWS 订阅，请选择您想要年度合同还是 PAYGO 订阅。
+.. 如果选择 AWS 订阅，请选择您想要的产品：
++
+*** 仅限 Cloud Volumes ONTAP（年度合同）
+*** 仅限 Cloud Volumes ONTAP（PAYGO）
+*** NetApp Intelligent Services（年度合同）
+*** NetApp Intelligent Services (PAYGO)
+
+
 
 
 . 选择“*添加订阅*”导航到提供商的市场并完成提供的步骤。
@@ -59,7 +66,7 @@ NOTE: 对于 AWS，您的帐户可能有多个可用的 NetApp 市场订阅。�
 
 .步骤
 . 从NetApp Console菜单中，选择“管理 >Licenses and subscriptions”。
-. 选择*市场订阅*。
+. 选择 *Marketplace 订阅*。
 +
 您只会看到与您当前正在查看的组织相关的订阅。
 
@@ -103,7 +110,7 @@ NOTE: 对于 AWS，您的帐户可能有多个可用的 NetApp 市场订阅。�
 
 .步骤
 . 从NetApp Console菜单中，选择“管理 >Licenses and subscriptions”。
-. 选择*市场订阅*。
+. 选择 *Marketplace 订阅*。
 . 选择与您要管理的订阅相对应的行中的操作菜单，然后选择*重命名*。
 
 
@@ -120,7 +127,7 @@ NOTE: 对于 AWS，您的帐户可能有多个可用的 NetApp 市场订阅。�
 
 .步骤
 . 从NetApp Console菜单中，选择“管理 >Licenses and subscriptions”。
-. 选择*市场订阅*。
+. 选择 *Marketplace 订阅*。
 . 选择与您要配置的订阅对应的行中的操作菜单，然后选择*配置*。
 . 在配置对话框中，选择要与订阅一起配置的凭据。您只能从与当前选定代理相关的凭据中进行选择。如果您没有看到想要使用的凭证，请尝试切换到不同的代理视图。
 
@@ -141,7 +148,7 @@ NOTE: 控制台支持标准模式下的身份和访问管理 (IAM)，使用组�
 
 .步骤
 . 从NetApp Console菜单中，选择“管理 >Licenses and subscriptions”。
-. 选择*市场订阅*。
+. 选择 *Marketplace 订阅*。
 . 在要关联的订阅行中，打开操作菜单，然后选择 *Associate* 。
 . 在*关联订阅*对话框中，选择要与订阅关联的 Console 组织。
 . 选择*关联*。
@@ -152,14 +159,14 @@ NOTE: 控制台支持标准模式下的身份和访问管理 (IAM)，使用组�
 [[view-credentials-associated-with-a-subscription]]
 == 查看与订阅关联的凭据
 
-您可以从*市场订阅*页面查看特定订阅的凭据。这使您可以验证订阅的计费方式。由于凭证与您正在使用的代理绑定，因此您必须选择与要查看的订阅相关联的代理。
+您可以从*市场订阅*页面查看特定订阅的凭据。这使您可以验证订阅的收费方式。由于凭据与您正在使用的代理绑定，因此必须选择与要查看的订阅关联的代理。
 
 
 NOTE: 如果需要，请使用顶部导航栏中的代理下拉菜单切换代理。
 
 .步骤
 . 从NetApp Console菜单中，选择“管理 >Licenses and subscriptions”。
-. 选择*市场订阅*。
+. 选择 *Marketplace 订阅*。
 . 在包含要查看其凭据的订阅的行中，选择 *View*。如果多个凭据与订阅相关联，则不会显示任何凭据，并指示您选择其他代理。
 
 
@@ -179,7 +186,7 @@ NOTE: 如果需要，请使用顶部导航栏中的代理下拉菜单切换代�
 
 .步骤
 . 在NetApp Console菜单中，选择“管理 >Licenses and subscriptions”。
-. 选择*市场订阅*。
+. 选择 *Marketplace 订阅*。
 . 在您要删除的订阅的行中，打开操作菜单并选择*删除*。
 . 在*删除订阅*对话框中，选择*删除*以确认要删除此订阅。
 

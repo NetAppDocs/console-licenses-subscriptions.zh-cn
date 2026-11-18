@@ -515,10 +515,6 @@
   <block id="85bb8fe222d28237b7a61c8962355819" category="admonition">*市场订阅*页面列出了所有许可证。有关特定数据服务的许可证详细信息，请使用“概览”仪表板上的数据服务图块。<block ref="9a2921323c53c040741c05db9c27525e" category="inline-link-macro-rx"></block> 。</block>
   <block id="aea9c467234db8f0360906cb49a2233c" category="section-title">添加新的市场订阅</block>
   <block id="2739fe5739941e5e38c954a74ec97f61" category="paragraph">您可以直接从控制台订阅市场订阅。</block>
-  <block id="2be16f237d558bd6b00788d28d21b37e" category="list-text">选择*市场订阅*。</block>
-  <block id="5aa066be2a651f3b22275be1f4cc2b4e" category="list-text">在*订阅*表上方，选择*添加订阅*。</block>
-  <block id="04a880965367eaf965a6ae341940ab0d" category="list-text">在添加订阅对话框中，选择一个云提供商。</block>
-  <block id="03863fd8ecb98c1d2286d087aaa70e52" category="list-text">如果选择 AWS 订阅，请选择您想要年度合同还是 PAYGO 订阅。</block>
   <block id="b3883d339b720269f1092a8f0dffcc59" category="list-text">选择“*添加订阅*”导航到提供商的市场并完成提供的步骤。</block>
   <block id="3b32a98dd42670af00af73ef3e4b0007" category="list-text">在云提供商市场完成后，返回控制台以完成该过程。</block>
   <block id="e858f445394700e621aa67dd8e3fe958" category="section-title">查看您的订阅</block>
@@ -558,7 +554,6 @@
   <block id="c53adc94271638b800aab67861b845fc" category="admonition">控制台支持标准模式下的身份和访问管理 (IAM)，使用组织来管理用户和资源。如果您在私人或受限模式下使用控制台，则可以使用控制台_帐户_来管理用户和资源，包括订阅。</block>
   <block id="e43ddb0fd3dbaee9a42e954a181ab141" category="list-text">选择*关联*。</block>
   <block id="3b446cd4e304253a8a5be3d76f1f7d85" category="section-title">查看与订阅关联的凭据</block>
-  <block id="002d431b6337f0842f2c8f341268a2ad" category="paragraph">您可以从*市场订阅*页面查看特定订阅的凭据。这使您可以验证订阅的计费方式。由于凭证与您正在使用的代理绑定，因此您必须选择与要查看的订阅相关联的代理。</block>
   <block id="305572f28aa8e98572395f6c22011dee" category="admonition">如果需要，请使用顶部导航栏中的代理下拉菜单切换代理。</block>
   <block id="c9db549b3c47c258a77389c2a1310393" category="section-title">删除订阅</block>
   <block id="f718d4efc769e352af879333b97563c1" category="list-text">在您要删除的订阅的行中，打开操作菜单并选择*删除*。</block>
@@ -924,7 +919,6 @@
   <block id="343b348d71ccb62dd010813fc2a13a5e" category="list-text"><block ref="6002f1f030715bc59708cf8f1b924fe3" category="inline-link-macro-rx"></block>。</block>
   <block id="259a94c9a9a486a09c1bd02fe5b547df" category="list-text"><block ref="9d10c472e1675ca6fce5c4e74a4b8028" category="inline-link-macro-rx"></block>。</block>
   <block id="57f2b91dd5d64f1e869c7510450457ba" category="list-text">或者，更新 *Invoice contacts* 和 *Notification contacts*。</block>
-  <block id="c574b540cd92e579d0adb2549eb5e6ad" category="list-text">或者，输入 *Cost center tag* 以将账单与内部会计代码关联。</block>
   <block id="d1aa6173b8b0f269bcc23f11e54d8e9f" category="list-text">出现提示时，请查看确认对话框，然后选择 *确认*。</block>
   <block id="7a65ea1273f42ee6be596842e800d703" category="summary">管理您直接从 NetApp (BYOL) 购买的用于 NetApp 数据服务的许可证。您可以查看已使用的许可证容量、容量使用情况和即将到期的有效期。</block>
   <block id="bdcdbfa9e9107af10507b1ac43ba121f" category="paragraph">您可以管理直接从 NetApp (BYOL) 购买的许可证，以便与 NetApp 数据服务（包括 Cloud Volumes ONTAP）配合使用。您可以查看已使用的许可证容量、容量使用情况和即将到期的有效期。</block>
@@ -982,17 +976,10 @@
   <block id="66f0f207e553b92ff141bcd4fe27ad0f" category="section-title">AWS 中 Cloud Volumes ONTAP 和数据服务的灵活计费</block>
   <block id="3d44d36eec8c18ebcfe6e7df6a18f232" category="inline-link-macro">Cloud Volumes ONTAP 发行说明</block>
   <block id="1248d5014ab39f00f176398e4dc459dd" category="paragraph">在 AWS 中，Cloud Volumes ONTAP 容量和 NetApp 数据服务可以通过不同的 AWS 市场订阅收费。有关 AWS 企业折扣计划 (EDP) 更改和建议的详细信息，请参见 <block ref="c708501d41f6c7c2b393d4e8c20c8b78" category="inline-link-macro-rx"></block>。</block>
-  <block id="55d4964721d8399c5c67100bdaa60f41" category="paragraph">如果您的 AWS 账户同时提供独立的 Cloud Volumes ONTAP 订阅和 NetApp Intelligent Services (NIS) 订阅，您可以使用*计费首选项*选择将哪个订阅用于 Cloud Volumes ONTAP 容量计费。</block>
-  <block id="5d31e1e7f8f8f7f232818d9271eaa736" category="admonition">计费行为取决于您是否已有通过 NIS 运行和计费的现有 Cloud Volumes ONTAP 系统，或者您是在添加独立 Cloud Volumes ONTAP 订阅后部署新系统。对于现有系统，除非您更新 *Billing preferences*，否则添加独立订阅不会更改计费。对于在独立订阅可用后创建的新部署，独立订阅默认用于 Cloud Volumes ONTAP 容量计费（Essentials/Freemium），除非您在 *Billing preferences* 中覆盖此设置。</block>
-  <block id="e6d41b6ffe1a3ac4ac6f49198a9d0e97" category="list-text">独立 Cloud Volumes ONTAP 订阅（推荐）：Cloud Volumes ONTAP 容量（Essentials/Freemium）</block>
-  <block id="4b7bf84649d39c27ca19dff9239bed8b" category="list-text">NetApp 智能服务 (NIS) 订阅：NetApp 数据服务（和 Cloud Volumes ONTAP Professional）</block>
-  <block id="d7d1942005392b35e5cbe164e61598f5" category="paragraph">独立的 Cloud Volumes ONTAP 订阅仅支持基于容量的 Essentials 和 Freemium 套餐。不支持 Professional 套餐，继续通过 NIS 收费。如果仅关联了独立订阅，则可以使用 Essentials 部署 Cloud Volumes ONTAP，但配置 Backup and Recovery 需要其他订阅。</block>
   <block id="eb93ecbd8fdefaf3fdba89c22f5eb489" category="section-title">配置位置</block>
   <block id="79422b968987cdd0a06fc1bfb81eff7e" category="paragraph">您可以在 *管理 &gt; Licenses and subscriptions &gt; Marketplace subscriptions* 下关联 AWS Marketplace 订阅，并在 *管理 &gt; Licenses and subscriptions &gt; Billing preferences* 下选择用于 Cloud Volumes ONTAP 容量计费的 Marketplace 订阅。您可以使用 Cloud Volumes ONTAP 使用情况报告验证收费详细信息。</block>
   <block id="2aef8c7aa3736a735e2c270ba5fba388" category="admonition">当您使用多种订阅类型或在房源之间迁移时，不会出现重复的计量。</block>
   <block id="24c5718a7b37767099a36f2e0a1ef086" category="list-text">*Marketplace provider* — 标识处理账单的云平台。提供商确定支持的功能、合同类型和续订规则。例如，AWS Marketplace 订阅使用基于帐户的计费，而 Azure 可能同时支持基于帐户和租户的模型。</block>
-  <block id="dbf314f960a580dec77c3328f5a7dcfe" category="list-text">如果您计划通过 AWS 市场中的独立 Cloud Volumes ONTAP 订阅收取 Cloud Volumes ONTAP 容量费用，Cloud Volumes ONTAP 系统必须使用受支持的基于容量的套餐（Essentials 或 Freemium）。独立列表不支持 Professional 套餐，并继续通过 NIS 订阅收费。选择所需套餐后，使用 NetApp Console 中的*账单首选项*选择用于 Cloud Volumes ONTAP 账单的市场订阅。</block>
-  <block id="3919d4b9a6b0d4b602f5cdf529c0ed29" category="admonition">对于 AWS，您的帐户可能有多个可用的 NetApp 市场订阅。如果仅关联独立的 Cloud Volumes ONTAP 订阅，则可以使用 Essentials 部署 Cloud Volumes ONTAP，但配置 Backup and Recovery 需要不同的订阅。要选择哪个订阅用于 Cloud Volumes ONTAP 容量计费（包括更改现有系统的计费），请转到 *Administration &gt; Licenses and subscriptions &gt; Billing preferences*。</block>
   <block id="9c4eec228f427828235463d59daed219" category="admonition">您需要部署控制台代理才能查看订阅信息。查看 Cloud Volumes ONTAP 的 BYOL 许可证也需要代理。</block>
   <block id="f7eccb32f78ffcc556a6e33ab837a577" category="section-title">查看套餐详细信息</block>
   <block id="57ad4bfee5bc61eaf0dd46379c75ae34" category="summary">在 NetApp Console 中管理您的 BYOL 许可证，以确保您的 Cloud Volumes ONTAP 系统具有所需容量的有效许可证。</block>
@@ -1107,4 +1094,29 @@
   <block id="d11ce840a3409047f1a6a0f11bf10453" category="paragraph-title">在账单偏好设置中，Keystone 字段用于什么？</block>
   <block id="96805c41b51ac0c39a675d261c6a02ac" category="paragraph">Keystone 字段将计量服务使用情况连接到您的 Keystone 计费配置文件。*协议 ID* 是一个唯一的标识符，它将 NetApp Console 中的账单记录与您的 Keystone 协议关联起来，并允许同步使用情况报告。*服务范围*列出了 Keystone 协议涵盖的服务或容量池，明确了包括哪些工作负载或部署，并确保只有符合条件的资源才通过 Keystone 计费。</block>
   <block id="1fe917b01f9a3f87fa2d7d3b7643fac1" category="sidebar">常见问题解答</block>
+  <block id="9e74f964be832424d75d00443a02abfd" category="paragraph">通过 AWS marketplace 订阅时，您可以从四种产品中进行选择：</block>
+  <block id="db69c473bc9f0522c1d1e82c01240f39" category="cell">产品/服务</block>
+  <block id="98198b44d2e1ab7fe6a5be24c488e659" category="cell">*仅限 Cloud Volumes ONTAP（年度合同）*</block>
+  <block id="1ab9338008d05cd8154f483bd90abd2f" category="cell">独立 Cloud Volumes ONTAP 产品，按年计费。推荐用于新的 Cloud Volumes ONTAP 部署。</block>
+  <block id="dd4a436c9beb7dcd8bf5dc5ae9f2f9d6" category="cell">*仅限 Cloud Volumes ONTAP（PAYGO）*</block>
+  <block id="09c1bb1a2812a02691d07d3c9086b724" category="cell">独立的 Cloud Volumes ONTAP 产品，具有灵活的基于使用情况的计费方式。推荐用于新的 Cloud Volumes ONTAP 部署。</block>
+  <block id="6a9fd5a32f74db17ecd0194530742aa8" category="cell">*NetApp Intelligent Services（年度合同）*</block>
+  <block id="65b3785afe1903b8b021d02cacdaf6b4" category="cell">NetApp 数据服务，按年计费。仅支持现有合同的 Cloud Volumes ONTAP。</block>
+  <block id="4f03c079a0ee3afb1e6a9c1ed79d4d79" category="cell">*NetApp Intelligent Services (PAYGO)*</block>
+  <block id="3edef72cedaf27c2ba4e10c912e9baf5" category="cell">NetApp 数据服务，采用灵活的基于使用情况的计费。仅支持现有合同的 Cloud Volumes ONTAP。</block>
+  <block id="c920df4a89ff6330ffaa097381cd8a4f" category="paragraph">如果这些订阅中有多个与您的 AWS 帐户相关联，请使用*计费首选项*选择哪个订阅用于 Cloud Volumes ONTAP 容量计费。</block>
+  <block id="5657b1b17a5fee02b8774f6bf5a5e7a2" category="paragraph">计费行为取决于您是否已有通过 NetApp Intelligent Services 订阅运行并计费的现有 Cloud Volumes ONTAP 系统，或者您是否在添加仅限 Cloud Volumes ONTAP 的订阅后部署新系统。对于现有系统，添加仅限 Cloud Volumes ONTAP 的订阅不会更改计费，除非您更新*计费首选项*。对于新部署，默认情况下，仅限 Cloud Volumes ONTAP 的订阅将用于 Cloud Volumes ONTAP 容量计费（Essentials/Freemium），除非您在*计费首选项*中将其覆盖。</block>
+  <block id="0410d47749298eb3edeea20578b17906" category="paragraph">仅限 Cloud Volumes ONTAP 的产品仅支持基于容量的 Essentials 和 Freemium 套餐。任何仅限 Cloud Volumes ONTAP 的产品均不支持 Professional 套餐，并且继续通过 NetApp Intelligent Services 订阅进行计费。如果您仅关联了仅限 Cloud Volumes ONTAP 的订阅，则可以使用 Essentials 部署 Cloud Volumes ONTAP，但配置备份和恢复需要 NetApp Intelligent Services 订阅。</block>
+  <block id="6ec7e17a566e328b2783ba5967fe8cb3" category="list-text">（可选）输入*成本中心标签*以将账单与内部会计代码相关联。</block>
+  <block id="f17334f879855cf7befcf9561bf97a15" category="list-text">如果您计划在 AWS 市场中通过 Cloud Volumes ONTAP only 订阅（年度合同或 PAYGO）为 Cloud Volumes ONTAP 容量计费，则 Cloud Volumes ONTAP 系统必须使用受支持的基于容量的套餐（Essentials 或 Freemium）。Professional 套餐不支持独立列表，并将继续通过 NetApp Intelligent Services （NIS）订阅计费。选择所需套餐后，请使用 NetApp Console 中的 *Billing preferences* 选择用于 Cloud Volumes ONTAP 计费的市场订阅。</block>
+  <block id="3f965d7c45cc0190b87c2becf5a471e9" category="admonition">对于 AWS，您的帐户可能有多个可用的 NetApp 市场订阅，涵盖四种产品类型：仅 Cloud Volumes ONTAP（年度合同）、仅 Cloud Volumes ONTAP（PAYGO）、NetApp Intelligent Services（年度合同）和 NetApp Intelligent Services（PAYGO）。如果您关联仅 Cloud Volumes ONTAP 订阅，则可以使用 Essentials 部署 Cloud Volumes ONTAP，但配置 Backup and Recovery 需要不同的订阅。要选择用于 Cloud Volumes ONTAP 容量计费的订阅（包括更改现有系统的计费），请转到 *管理 &gt; Licenses and subscriptions &gt; 计费首选项*。</block>
+  <block id="43d2cf2ce71b8435c7a906180eb4df47" category="list-text">选择 *Marketplace 订阅*。</block>
+  <block id="24ebc7d3fd7281fa0b500d76d5fe3e8f" category="list-text">在*订阅*表格上方，选择*添加订阅*。</block>
+  <block id="91df5427a9330980edecff2e8529da59" category="list-text">在*添加订阅*对话框中，选择一个云提供商。</block>
+  <block id="8281d9827f7929a1dbe1ae8a19025c6f" category="list-text">如果选择 AWS 订阅，请选择您想要的产品：</block>
+  <block id="ee229d507e42587befe7ec1f402601b6" category="list-text">仅限 Cloud Volumes ONTAP（年度合同）</block>
+  <block id="c5dba2e1bb5fa2beb5c0ca425e27217b" category="list-text">仅限 Cloud Volumes ONTAP（PAYGO）</block>
+  <block id="4ba62f564fde21087abb74a5b0fa4893" category="list-text">NetApp Intelligent Services（年度合同）</block>
+  <block id="e887dcff53cffb8d0e6690ae76695c8a" category="list-text">NetApp Intelligent Services (PAYGO)</block>
+  <block id="4e47334c9911a187f90ac8730b66533c" category="paragraph">您可以从*市场订阅*页面查看特定订阅的凭据。这使您可以验证订阅的收费方式。由于凭据与您正在使用的代理绑定，因此必须选择与要查看的订阅关联的代理。</block>
 </blocks>
